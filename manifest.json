@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Air Quality Badge v2 (Open-Meteo)",
+  "version": "2.0.0",
+  "description": "Free public API (Open-Meteo Air Quality). PM2.5 badge + color icon, presets, geolocation, auto-refresh.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
